@@ -1,0 +1,53 @@
+
+---------------------------------------------------------------------
+	FOOD ORDERING APP WITH REACT.JS+TAILWINDCSS+REDUX TOOLKIT
+---------------------------------------------------------------------
+
+1.	>>>create-vite@latest
+	Project Name: PizzaHunt
+	select a framework: REACT
+	select a variant: javascript
+2.	>>>cd PizzaHunt
+	>>>npm install
+	>>>npm run dev
+3.	delete App.css in src App.css>src 
+4.	delete public folder
+5.	Use flaticon website to choose the logo image
+6.	>>>npm i react-router-dom
+	>>>npm run dev ------it is to run the app in the browser
+7.	for setting tailwind css in the project 
+	vite with tailwind ----search in search bar and open documents (we can also find these cmd in website)
+	>>>npm install -D tailwindcss postcss autoprefixer
+	>>>npm tailwindcss init -p
+8.	>>>npm i react-icons
+9.	importing redux toolkit in the react project(also install the redux extention in crome profile)
+	>>>npm install @reduxjs/toolkit
+	>>>npm install react-redux
+10.	for toast msgs 
+	>>> npm i react-hot-toast
+	(open react hot toast.com for information and documentation)
+11. importing animations for loading (react spinner in search bar for more info)
+	>>>npm install --save react-spinners
+	(go to home page [www.davidhu.io/react-spinners/]) for searching suitable animations
+	
+	
+12. posting the project in github
+	! make new repository for the project 
+	>>>git init
+	>>>git add .
+	>>>git commit -m "any msg if any"
+	>>>git branch -M main
+	>>>git remote add origin https://github.com/22nn1a4237/project name.git(add the website of ur project)
+	>>>git push -u origin main
+	Now the whole project will be uploaded to the project 
+	
+13. How to host the project in the browser
+	! open the website vercel.com and then login to it 
+	! click on add new
+	! connect all the project 
+	! import the pizzahunt project and then click on deploy
+	it takes more time and the entire project is uploaded to the network
+	! click on continue to Dashboard
+	Now u will get the url of ur project 
+
+
